@@ -1,0 +1,51 @@
+# Ortam ve gizli dosyalar
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.secret
+secrets/
+credentials*.json
+
+# Python sanal ortam ve önbellek
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE ve sistem dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Açık atölye klasöründeki Antigravity IDE kurulum dosyaları
+/appx/
+/bin/
+/locales/
+/resources/
+/tools/
+/Antigravity IDE.exe
+/Antigravity IDE.VisualElementsManifest.xml
+/chrome_100_percent.pak
+/chrome_200_percent.pak
+/d3dcompiler_47.dll
+/dxcompiler.dll
+/dxil.dll
+/ffmpeg.dll
+/icudtl.dat
+/libEGL.dll
+/libGLESv2.dll
+/LICENSES.chromium.html
+/resources.pak
+/snapshot_blob.bin
+/unins000.dat
+/unins000.exe
+/v8_context_snapshot.bin
+/vk_swiftshader.dll
+/vk_swiftshader_icd.json
+/vulkan-1.dll
